@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My GitHub Profile</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 700px;
+            margin: 50px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        h2 {
+            color: #0077b6;
+        }
+
+        p {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            background: #f4f4f4;
+            margin: 10px 0;
+            padding: 12px;
+            border-radius: 8px;
+        }
+
+        .footer {
+            margin-top: 25px;
+            color: #777;
+            font-size: 14px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #0077b6;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .btn:hover {
+            background: #005f87;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Hello, I'm Nikita 👋</h1>
+
+    <h2>Master of Business Analytics Student</h2>
+
+    <p>
+        I am a 24-year-old student currently pursuing a
+        <strong>Master of Business Analytics</strong>.
+        I completed my <strong>Bachelor of Business Management (BBM)</strong>
+        and have a strong interest in business analytics,
+        data-driven decision making, and technology.
+    </p>
+
+    <h2>About Me</h2>
+
+    <ul>
+        <li>🎓 Age: 24</li>
+        <li>📚 Currently studying: Master of Business Analytics</li>
+        <li>🎓 Completed: Bachelor of Business Management (BBM)</li>
+        <li>📊 Interested in Data Analytics & Business Intelligence</li>
+        <li>💻 Learning HTML, Python, SQL & Data Visualization</li>
+    </ul>
+
+    <a href="https://github.com/" class="btn">Visit My GitHub</a>
+
+    <div class="footer">
+        <p>© 2026 Nikita | Business Analytics Student</p>
+    </div>
+
+</div>
+
+</body>
+</html>
